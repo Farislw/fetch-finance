@@ -1,0 +1,11 @@
+{
+  "_comment": "示例：将技能目录挂到 clawdbot。实际键名以本机 clawdbot 版本文档为准，可用 clawdbot config get 查看。",
+  "skills": {
+    "dir": "D:/skill",
+    "entries": {
+      "github-fetch-bank-claw": {
+        "enabled": true
+      }
+    }
+  }
+}

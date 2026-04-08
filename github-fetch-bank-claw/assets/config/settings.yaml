@@ -1,0 +1,27 @@
+# 系统配置 — 银行软件开发中心产品经理 Skill
+
+# 爬虫配置
+crawler:
+  request_timeout: 30
+  retry_times: 3
+  delay_between_requests: 2
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  max_articles_per_source: 10
+  max_readme_chars: 12000   # GitHub 等「再爬一层」时单条 README 最大字符数
+
+# 内容过滤
+filter:
+  min_article_length: 100
+  max_article_length: 5000
+  exclude_keywords: ["广告", "推广", "赞助", "点击查看"]
+
+# 报告生成（面向行内 PM 简报，条目数可按机构习惯调整）
+report:
+  max_opportunities: 5
+  min_opportunity_score: 6.0
+  output_format: "markdown"
+
+# 日志
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
